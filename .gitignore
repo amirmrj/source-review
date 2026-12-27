@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.wrangler/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.dev.vars*
+
+# Results of `npm run eval`
+eval/results*.json
+
+.DS_Store
+*.log

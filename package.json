@@ -1,0 +1,30 @@
+{
+  "name": "source-review",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI verification workspace: Claude proposes, code verifies every quote word for word, the person decides.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server/node-server.mjs",
+    "test": "node --test test/*.mjs",
+    "eval": "node eval/run-eval.mjs"
+  },
+  "license": "MIT",
+  "author": "Amir Meraji <hello@amirmeraji.com> (https://amirmeraji.com)",
+  "homepage": "https://amirmeraji.com/source-review/",
+  "repository": { "type": "git", "url": "git+https://github.com/amirmrj/source-review.git" },
+  "engines": { "node": ">=22.13" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "pdfjs-dist": "^6.5.438",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
