@@ -23,13 +23,13 @@ Source Review puts each statement next to the passage it was checked against, in
 5. **The person decides.** The reviewer accepts, edits or keeps each statement as written. Nothing in the draft changes before that, and every decision can be undone.
 6. **The review ends with a record.** The final screen lists every decision and shows the revised draft tracked, side by side or clean, ready to export with its review notes.
 
-| Verdict | Mark | What it means |
-|---|---|---|
-| Agrees with your source | ✓ | A verified passage states it |
-| Contradicted by your source | × | A verified passage says something incompatible |
-| Your sources disagree | ≠ | Two distinct, verified passages disagree with each other |
-| Not in your sources | ○ | Nothing provided settles it |
-| Needs your judgment | ? | The sources are ambiguous, or the evidence could not be verified |
+| Verdict | What it means |
+|---|---|
+| Agrees with your source | A verified passage states it |
+| Contradicted by your source | A verified passage says something incompatible |
+| Your sources disagree | Two distinct, verified passages disagree with each other |
+| Not in your sources | Nothing provided settles it |
+| Needs your judgment | The sources are ambiguous, or the evidence could not be verified |
 
 ![Two sources disagree about a kettle's capacity, so the inspector shows both passages and offers both wordings](docs/screenshots/06-conflict.webp)
 
@@ -46,7 +46,7 @@ I designed and built Source Review: problem framing, interaction and visual desi
 - **When sources disagree, it does not choose.** A conflict needs two distinct verified passages. The reviewer sees both and picks the wording.
 - **Changed evidence expires old verdicts.** Replacing a source marks the affected statements as changed, and nothing counts as agreed until the review runs again.
 - **Sources are untrusted data, not instructions.** The draft and documents are passed to the model as content to examine. This makes it harder for text inside a PDF to steer the review. It is not a guarantee.
-- **Marks do not rely on colour.** Each verdict has its own glyph, and agreed statements stay quiet so attention goes to the exceptions.
+- **Marks do not rely on colour.** Each verdict has its own mark, and agreed statements stay quiet so attention goes to the exceptions.
 - **Accept, Edit and Keep as written are equal choices.** Each is one key away (`A`, `E`, `D`), and `Ctrl`/`⌘` + `Z` undoes.
 
 ## Tech stack
